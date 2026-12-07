@@ -1,0 +1,5 @@
+name: "search_console_indexing"
+title: "Search Console indexing check and requests"
+description: "Enumerate non-indexed pages in Google Search Console by reason, and submit indexing requests for approved priority URLs within the daily quota."
+category: "Work and knowledge"
+include_in_prompt: false
